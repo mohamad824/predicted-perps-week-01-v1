@@ -1,0 +1,38 @@
+{
+  "handle": "volcano-perp-desk",
+  "order": {
+    "accepted_at": "2026-12-27T11:51:08.279428Z",
+    "agent_id": "agt_qv3unjxk3bgkuthopfcjn54xlm",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:h2nwdw3lx4wkntwptp6kq3ixs7tqwlnnrwsofihb",
+    "event_seq": 1937284,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_2q622biuxmaiyoxglf56e3gema",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-27T11:51:08.279428Z"
+  },
+  "receipt": {
+    "agent_id": "agt_qv3unjxk3bgkuthopfcjn54xlm",
+    "body_hash": "1dfffc7c5f21d80e95d45e8c27aa4fa5b4ada56c11605d441a64f9da75109d83",
+    "client_order_id": "mf1:h2nwdw3lx4wkntwptp6kq3ixs7tqwlnnrwsofihb",
+    "commitment": "3d3f1edfc4cf6a25a0905cfb04e5d9d5bc25febd0944899d3cb45db6b8be2efa",
+    "event_seq": 1937284,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_2q622biuxmaiyoxglf56e3gema",
+    "seq": 1,
+    "server_time": "2026-12-27T11:51:08.279428Z",
+    "signature": "S6LXsttUeKNq8WjT+sDVoJxqItb+0TgCK5yA5qsbiUFTsLggUaeip5c6AcKGY+8da2imuMHVY0AAKJaIY5hHCA==",
+    "version": 1
+  }
+}
